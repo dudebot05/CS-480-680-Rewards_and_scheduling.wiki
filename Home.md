@@ -1,0 +1,1 @@
+Welcome to the Loyals Booking application wiki! Here will be a compilation of references and information relevant to the development of our project for the team's convenience.
