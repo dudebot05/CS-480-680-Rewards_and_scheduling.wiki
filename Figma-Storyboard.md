@@ -1,0 +1,1 @@
+The link to the Figma storyboard that we created for our project is linked [here](https://www.figma.com/design/bX35pqrNj5k1K10I69IWSo/BARP?node-id=2-54560&t=449eU2di7tl9mhKp-0).
